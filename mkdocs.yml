@@ -98,10 +98,14 @@ nav:
       - Приоритет оператора: prog3/07/prioritet_operatora.md
     - Блок настава:
       - Задатак за блок наставу из ПИТ: prog3/blok/zadatak.md
-  - Programming 1:
+  - Programming 4:
     - Добродошли: prog4/index.md
     - Базе података:
       - A01: prog4/05/A01.md
+  - PIT 4:
+    - Добродошли: pit4/index.md
+    - Базе података:
+      - Priprema 1: pit4/priprema1.md
   - Web Design:
     - Добродошли: webd/index.md
     - Увод у веб дизајн:
