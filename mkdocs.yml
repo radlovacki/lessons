@@ -213,7 +213,10 @@ nav:
       - Чување измена на постојећим фајловима: softdev/03_version/commita.md
       - Уклањање и премештање фајлова: softdev/03_version/rmmv.md
       - Игнорисање фајлова: softdev/03_version/ignore.md
-
+  - Матурски испит:
+    - Електротехничар информационих технологија: etit/index.md
+    - Тест за проверу стручно теоријских знања:
+      - Програмирање C: etit/programiranjec.md
 markdown_extensions:
   - attr_list
   - md_in_html
