@@ -206,6 +206,7 @@ nav:
       - Остали структурни дијаграми: softdev/02_techdoc/strukturni.md
       - Израда дијаграма секвенце: softdev/02_techdoc/sequence.md
       - Остали дијаграми понашања: softdev/02_techdoc/ponasanja.md
+      - ОБАВЕЗАН ДОМАЋИ ЗАДАТАК: softdev/02_techdoc/domaci.md
     - Контрола верзија и сарадња:
       - Иницијална подешавања: softdev/03_version/setup.md
       - Креирање репозиторијума: softdev/03_version/init.md
