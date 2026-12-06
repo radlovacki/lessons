@@ -128,6 +128,8 @@ nav:
       - Бокс модел: webd/02/boxmodel.md
       - Табеле: webd/02/10_tabele.md
       - Распоређивање елемената: webd/02/layout.md
+      - Припрема за тест: webd/02/priprema-kontrolni.md
+      - Решење припреме за контролни: webd/02/resenje-pripreme.md
     - JS:
       - fetch примери: webd/js/fetch.md
     - Блок настава:
